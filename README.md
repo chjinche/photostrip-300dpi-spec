@@ -21,12 +21,27 @@ console.log(layout);
 // { width: 600, height: 1800, rects: [ { x: 36, y: 36, w: 528, h: 360 }, ... ] }
 ```
 
-## Live Browser Tools (Zero Upload, No Watermark)
+## Best Free Online Photobooth & Photo Strip Makers (2026)
 
-- **Live webcam capture**: Try the browser-only [online photobooth](https://photostripmaker.app/online-photobooth) — snaps 4 frames locally via `getUserMedia` with 0s / 3s / 5s timer and no sign-up.
-- **300 DPI print sheet generator**: Lay out double `4×6` strips or `A4` / `US Letter` sheets with dashed cut guides using [print photo strip](https://photostripmaker.app/print-photo-strip).
+If you prefer a ready-to-use browser tool over writing your own Canvas renderer, here is a 2026 comparison of 6 popular web tools (see full breakdown in the [2026 photo strip maker comparison](https://photostripmaker.app/best-photo-strip-maker)):
+
+| Tool | Watermark-Free | 100% Local (No Upload) | Webcam Booth + Retake | 300 DPI `4×6` Print Sheet | Sign-Up |
+|---|---|---|---|---|---|
+| **[PhotoStripMaker](https://photostripmaker.app/)** | Yes (free) | Yes (HTML5 Canvas) | Yes (`0s/3s/5s` + Retake) | Yes (`1200×1800 px` + cut line) | None |
+| **Rollbooth** | Corner watermark | Browser-based | Yes (45+ retro filters) | Single strip focus | None |
+| **RetroCam Studio** | Yes | Browser-based | Upload-focused inner page | Yes (`1200×1800 px`) | None |
+| **PhotoBooth Online** | Varies by template | Mixed | Yes (multi-step flow) | Basic | None |
+| **Canva** | Free tier (Pro assets paid) | Cloud upload | No native 4-pose timer | Manual setup | Required |
+| **Webcam Toy** | Optional | Browser-based | Single-shot only | No | None |
+
+### Direct Browser Tools (Zero Upload, No Watermark)
+
+- **Live webcam capture**: Open the browser-only [online photobooth](https://photostripmaker.app/online-photobooth) — snaps 4 poses locally via `getUserMedia` with `0s / 3s / 5s` countdown, B&W/film presets, single-frame retake, and zero sign-up.
+- **300 DPI print sheet generator**: Lay out double `4×6` strips (`1200×1800 px`) or `A4` / `US Letter` sheets with dashed center cut guides using [print photo strip](https://photostripmaker.app/print-photo-strip).
 - **Full sizing reference**: Inches, millimeters, pixel tables, and printer DPI tips in the [photo booth strip size](https://photostripmaker.app/photo-booth-strip-size) guide.
 - **Upload & collage maker**: Build classic or Korean 4-cut strips from existing photos on [PhotoStripMaker](https://photostripmaker.app/).
+
+*Last updated: December 27, 2026.*
 
 ## License
 
