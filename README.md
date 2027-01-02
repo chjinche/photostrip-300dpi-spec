@@ -21,9 +21,9 @@ console.log(layout);
 // { width: 600, height: 1800, rects: [ { x: 36, y: 36, w: 528, h: 360 }, ... ] }
 ```
 
-## Best Free Online Photobooth & Photo Strip Makers (2026)
+## Best Free Online Photobooth & Photo Strip Makers (2027)
 
-If you prefer a ready-to-use browser tool over writing your own Canvas renderer, here is a 2026 comparison of 6 popular web tools (see full breakdown in the [2026 photo strip maker comparison](https://photostripmaker.app/best-photo-strip-maker)):
+If you prefer a ready-to-use browser tool over writing your own Canvas renderer, here is a 2027 comparison of 6 popular web tools (see full breakdown in the [2027 photo strip maker comparison](https://photostripmaker.app/best-photo-strip-maker)):
 
 | Tool | Watermark-Free | 100% Local (No Upload) | Webcam Booth + Retake | 300 DPI `4×6` Print Sheet | Sign-Up |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ If you prefer a ready-to-use browser tool over writing your own Canvas renderer,
 - **Full sizing reference**: Inches, millimeters, pixel tables, and printer DPI tips in the [photo booth strip size](https://photostripmaker.app/photo-booth-strip-size) guide.
 - **Upload & collage maker**: Build classic or Korean 4-cut strips from existing photos on [PhotoStripMaker](https://photostripmaker.app/).
 
-*Last updated: December 27, 2026.*
+*Last updated: January 2, 2027.*
 
 ## License
 
